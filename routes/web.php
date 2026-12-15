@@ -10,3 +10,7 @@ Route::get('/dashboard', function () {
     return view('dashboard');
 })->name('dashboard');
 
+Route::get('/menu', function () {
+    return view('menu');
+})->name('menu');
+
